@@ -2,6 +2,8 @@
 
 When the moon rises and sets today at your location, for [TRMNL](https://trmnl.com) e-paper displays, with the moon drawn in its current phase.
 
+**[Install on TRMNL](https://trmnl.com/recipes/moonrise-moonset-535892)**
+
 ![Full layout](docs/full.png)
 
 | Portrait | TRMNL X | Half (vertical) |
